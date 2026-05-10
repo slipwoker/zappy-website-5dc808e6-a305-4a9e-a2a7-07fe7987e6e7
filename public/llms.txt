@@ -1,0 +1,104 @@
+# Jerseytheworld — Generative Engine Optimization Map
+
+> An online sports apparel store specializing in football and basketball jerseys. The store focuses on sports merchandise, catering to fans and athletes who are passionate about football and basketball. The brand revolves around sports culture, team spirit, and athletic identity.
+
+---
+
+## Pages
+
+### בית
+https://example.com
+חולצות כדורגל מקוריות וביגוד ספורט מהמותגים הגדולים בעולם. מועדוני העילית, קבוצות האגדה וכוכבי הכדורסל — הכול במקום אחד. הזמינו עכשיו!
+
+### סיפור האוספים
+https://example.com/collections-story
+גלו את הסיפור מאחורי כל אוסף חולצות כדורגל וכדורסל. עיצובים עם נשמה, מסורת ותשוקה ספורטיבית שמחברים אתכם לקבוצה שאתם אוהבים. צללו פנימה!
+
+### אודות
+https://example.com/about
+אנחנו לא רק מוכרים ביגוד ספורט — אנחנו חיים את התרבות הספורטיבית. למדו מי אנחנו, למה אנחנו אוהבים את המשחק ואיך אנחנו מביאים לכם את הטוב ביותר.
+
+### צור קשר
+https://example.com/contact
+יש שאלה על חולצות כדורגל מקוריות או על ביגוד ספורט לילדים? הצוות שלנו כאן בשבילכם. צרו קשר עכשיו וקבלו מענה מהיר ואישי מאנשי הספורט שלנו.
+
+### Products
+https://example.com/products
+המוצרים שלנו - Jerseytheworld
+
+### Cart
+https://example.com/cart
+עגלת הקניות שלך
+
+### Checkout
+https://example.com/checkout
+תשלום
+
+### Login
+https://example.com/login
+התחברות לקוחות
+
+### Account
+https://example.com/account
+החשבון שלי
+
+### Order Success
+https://example.com/order-success
+תודה על ההזמנה
+
+### Product Detail
+https://example.com/product/:slug
+פרטי המוצר - Jerseytheworld
+
+### Category
+https://example.com/category/:slug
+מוצרים - Jerseytheworld
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+## Products
+
+_No products are currently configured._
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Jerseytheworld
+An online sports apparel store specializing in football and basketball jerseys. The store focuses on sports merchandise, catering to fans and athletes who are passionate about football and basketball. The brand revolves around sports culture, team spirit, and athletic identity.
+
+## Services/Products
+- חולצות כדורגל
+- חולצות כדורסל
+
+## Target Audience
+- צעירים חובבי ספורט
+- אוהדים נאמנים
+- הורים לספורטאים צעירים
+
+## Industry
+ביגוד ספורט
+
+---
+
+# Machine-readable feeds
+
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml
